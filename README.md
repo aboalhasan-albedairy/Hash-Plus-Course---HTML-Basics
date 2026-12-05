@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./Hashh-Plus.png" alt="شعار منصة هاش بلس" width="120" />
+  <img src="./Hash-Plus.png" alt="شعار منصة هاش بلس" width="120" />
   <h1>🌐 رحلة تعلّم HTML (ضمن دورة بناء موقع سفر وسياحة) — منصة هاش بلس</h1>
   <p>
     سجل عملي يوثّق خطواتي وتطبيقاتي في <strong>HTML</strong> درساً بدرس أثناء دراسة الدورة عبر منصة <strong>هاش بلس</strong>.
