@@ -12,48 +12,61 @@
 
 <body>
     <img src="Hash-Plus.png" alt="شعار هاش بلس" id="logo">
-    <!--مثال على Strong-->
-    <p>تذكر دائماً أن <strong>التعلم المستمر</strong>هو طريق النجاح الوحيد.</p>
+    <!--مثال على loading = lazy-->
+    <!--نستخدم lazy loading من اجل انه في حالة الانترنت بطيء والموقع عنده عناصر خارجية كثير فنخلي يحمل الموقع اولا ثم العناصر ثانيا-->
+    <br>
+    <img src="https://www.w3schools.com/js/img_javascript_480.jpg" height=100 alt="JavaScript Logo" loading="lazy">
+    <br>
+    <!--مثال على قوائم غير مرتبة-->
+    <p>لغات الويب ثلاثة</p>
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JS</li>
+    </ul>
+    <!--مثال على قوائم مرتبة-->
+    <p>اساسيات البرمجة الموجودة في اي لغة برمجة في عالم "إلا لغة التجميع الي راح تخليك تكره الكتابة من اساسها لانه
+        معتمدة على المسجلات وتحفظ اماكنها واسمائها وسالفة اكبر واعقد من شرحها "</p>
+    <ol>
+        <li>print</li>
+        <li>variables and types</li>
+        <li>collections</li>
+        <li>Operators</li>
+        <li>input</li>
+        <li>conditions</li>
+        <li>loops</li>
+        <li>functions</li>
+    </ol>
 
-    <!--مثال على em-->
-    <p>يجب عليك المذاكرة <em>بشكل يومي وبانتظام</em> لتفوق باهر.</p>
+    <!--مثال على قوائم المصطلحات-->
 
-    <!--مثال على mark-->
-    <p>مرحباً تم العثور على كلمة <mark>HTML</mark> في 15 موضعاً مختلفاً داخل موقعنا.</p>
+    <dl>
+        <dt>HTML</dt>
+        <dd>لغة نصوص تشعبية تستخدم في بناء هيكل صفحة الويب</dd>
+    </dl>
 
-    <!--مثال على small-->
-    <p>هذا جزء مخصص لمنصة هاش بلس <small>حقوق الملكية محفوظة</small></p>
+    <!--مثال على حاويتي div و span-->
+    <div class="Card">
+        <p>هذه حاوية بطاقة</p>
+    </div>
+     
+    <p>لماذا تطير الطيور والغيوم <span>سؤال يراودني</span></p>
 
-    <!--مثال على del-->
-    <p>السعر السلعة كان <del>100$</del> الان اصبح ب 70$.</p>
+    <!--ترى انا ما راح اكتب مثال عن الفرق بين id و class والسبب هو
+    id : لتحديد عنصر واحد مميز لذلك id نادر ولا يتكرر
+    class : من اسمه هو قالب يتكرر مع العناصر المختلفة
+    -->
 
-    <!--مثال على sub و sup-->
-    <p>اضرب H<sub>2</sub>O مرتين فتصير عندنا (H<sub>2</sub>O)<sup>2</sup></p>
-
-    <!--مثال على code-->
-    <p>أول برنامج كتبته وهو الذي دخلك على معمعة البرمجة الي انت مو أدها كان <code>print("hello world")</code></p>
-
-    <!--مثال على a with href-->
-    <a href="https://learn.ihashplus.com/platform/explore" target="_blank" rel="noopner noreferrer">استكشف دورات هاش
-        بلس</a>
-
-    <!--مثال على a with href = id-->
-    <p><a href="#logo">ارجع إلى البداية</a></p>
-
-    <!--مثال على a with target= _blank-->
-    <p>
-        <a href="https://learn.ihashplus.com/platform/course/%D8%A3%D8%B3%D8%A7%D8%B3%D9%8A%D8%A7%D8%AA-javascript-%D9%84%D9%84%D9%85%D8%A8%D8%AA%D8%AF%D8%A6%D9%8A%D9%86"
-            target="_blank" rel="noopner noreferrer">استكشف دورات هاش بلس</a> -->
-
-    </p>
-    <!--مثال على a with href= mailto:-->
-    <p><a href="mailto:contarct@acad.org">للتواصل معنا عبر البريد الإلكتروني</a></p>
-
-    <!--مثال على a with href= tel:-->
-    <p><a href="tel:+97012345678">لتواصل معنا عبر الهاتف</a></p>
-
-    <!--مثال على a with download-->
-    <p><a href="Hash-Plus.png" download="حمل الشعار">يمكنك الحصول على نسخة من شعار هاش بلس</a></p>
+    <!-- 
+    header : هذا وسم الراس الصفحة يوضع فيه الشعار ووسم nav
+    nav : شريط التنقل
+    main : هنا تبدا محتوى الصفحة الفعلي
+    section : هذا قسم الصفحة
+    article : هذا يمثل مقال 
+    aside : هذا يمثل محتوى جانبي يظهر على الجنب مثل الإعلانات
+    footer : هذا يخص محتوى الي في نهاية الصفحة الحقوق التواصل وغير ذلك
+    بصراحة احس موضوعها لحاله كمثال راح ياخذ مني وقت كثير فشرحت معاني وبس
+    -->
 </body>
 
 </html>
